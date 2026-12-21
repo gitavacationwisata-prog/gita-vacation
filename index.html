@@ -1,562 +1,134 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gita Vacation - Jelajahi Keindahan Wisata</title>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gita Vacation — Paket Wisata Jogja, Dieng, Bromo & Bandung, Gathering dan Sewa Transportasi</title>
+<meta name="description" content="Gita Vacation membantu paket wisata dan gathering ke Jogja, Dieng, Bromo dan Bandung, outbound, sewa mobil, ELF dan bus pariwisata, tiket pesawat dan kereta, serta hotel dan villa. Itinerary custom, konsultasi lewat WhatsApp.">
+<link rel="canonical" href="https://gitavacation.com/">
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="id_ID"><meta property="og:site_name" content="Gita Vacation">
+<meta property="og:title" content="Gita Vacation — Liburan Tinggal Berangkat">
+<meta property="og:description" content="Paket wisata Jogja, Dieng, Bromo & Bandung, gathering, outbound, transport, tiket, hotel dan villa dalam satu pintu.">
+<meta property="og:url" content="https://gitavacation.com/"><meta property="og:image" content="https://gitavacation.com/assets/og-gita-vacation.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b3d2e">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TravelAgency", "name": "Gita Vacation", "url": "https://gitavacation.com/", "telephone": "+6285196383417", "sameAs": ["https://instagram.com/gita_vacation"], "areaServed": "Indonesia", "description": "Paket wisata, gathering, outbound, sewa mobil, ELF dan bus, tiket pesawat dan kereta, serta hotel dan villa."}</script>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}
-body{background:#fff;color:#1e293b;overflow-x:hidden}
-header{background:#fff;padding:18px 5%;border-bottom:1px solid #e2e8f0;display:flex;justify-content:space-between;align-items:center}
-.brand{font-size:26px;font-weight:800;color:#0f172a;letter-spacing:-0.5px}
-.brand span{color:#059669}
-.status-badge{background:#d1fae5;color:#065f46;padding:6px 14px;border-radius:50px;font-size:13px;font-weight:600}
-.showcase-layout{display:grid;grid-template-columns:1.15fr 0.85fr;align-items:center;min-height:600px;background:linear-gradient(90deg,rgba(255,255,255,0.22) 0%,rgba(255,255,255,0.58) 55%,rgba(255,255,255,0.72) 100%),url('Bromo Volcano Jeep Land Cruisser.jpg') center/cover no-repeat fixed;padding:30px 5% 40px 0;gap:30px}
-.arc-container{position:relative;width:100%;height:560px;display:flex;align-items:center;touch-action:pan-y}
-.arc-item{position:absolute;transition:all .7s cubic-bezier(.22,1,.36,1);overflow:hidden;cursor:pointer;background:#d1fae5;user-select:none}
-.arc-item img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;transition:transform .6s ease}
-.arc-item.pos-0{left:0;top:50%;width:510px;height:520px;border-radius:0 260px 260px 0;border:6px solid #059669;border-left:none;box-shadow:18px 18px 45px rgba(5,150,105,.25);transform:translate3d(0,-50%,0) scale(1);z-index:30;opacity:1;cursor:default}
-.arc-item.pos-0 img{transform:scale(1.03)}
-.arc-item.pos-1{left:400px;top:38px;width:96px;height:96px;border-radius:50%;border:4px solid #fff;box-shadow:0 10px 24px rgba(15,23,42,.18);z-index:25;opacity:.92}
-.arc-item.pos-2{left:485px;top:148px;width:108px;height:108px;border-radius:50%;border:4px solid #fff;box-shadow:0 12px 26px rgba(15,23,42,.2);z-index:26;opacity:.96}
-.arc-item.pos-3{left:495px;top:285px;width:108px;height:108px;border-radius:50%;border:4px solid #fff;box-shadow:0 12px 26px rgba(15,23,42,.2);z-index:26;opacity:.96}
-.arc-item.pos-4{left:420px;top:412px;width:96px;height:96px;border-radius:50%;border:4px solid #fff;box-shadow:0 10px 24px rgba(15,23,42,.18);z-index:25;opacity:.92}
-.arc-item.pos-5{left:295px;top:480px;width:78px;height:78px;border-radius:50%;border:3px solid #fff;box-shadow:0 8px 18px rgba(15,23,42,.15);z-index:22;opacity:.8}
-.arc-item.pos-6{left:170px;top:495px;width:68px;height:68px;border-radius:50%;border:3px solid #fff;z-index:18;opacity:.65}
-.arc-item.pos-7{left:60px;top:480px;width:60px;height:60px;border-radius:50%;border:3px solid #fff;z-index:15;opacity:.45}
-.arc-item.pos-8{left:60px;top:10px;width:60px;height:60px;border-radius:50%;border:3px solid #fff;z-index:15;opacity:.45}
-.arc-item.pos-9{left:170px;top:-10px;width:68px;height:68px;border-radius:50%;border:3px solid #fff;z-index:18;opacity:.65}
-.arc-item.pos-10{left:285px;top:0px;width:78px;height:78px;border-radius:50%;border:3px solid #fff;box-shadow:0 8px 18px rgba(15,23,42,.15);z-index:22;opacity:.8}
-.arc-item:not(.pos-0):hover{transform:scale(1.12);border-color:#059669;opacity:1;z-index:29}
-.arc-badge{position:absolute;bottom:36px;left:28px;background:rgba(15,23,42,.82);backdrop-filter:blur(6px);color:#fff;padding:12px 20px;border-radius:16px;border-left:4px solid #10b981;max-width:340px;opacity:0;transition:opacity .4s ease}
-.arc-item.pos-0 .arc-badge{opacity:1}
-.arc-badge small{color:#6ee7b7;font-weight:700;font-size:11px;text-transform:uppercase;display:block;margin-bottom:2px}
-.arc-badge strong{font-size:17px;display:block}
-.info-column{padding-left:30px;max-width:520px}
-.welcome-tag{display:inline-block;background:#d1fae5;color:#065f46;font-size:12px;font-weight:700;padding:5px 14px;border-radius:50px;margin-bottom:14px}
-.info-column h1{font-size:36px;color:#0f172a;font-weight:800;line-height:1.2;margin-bottom:10px}
-.info-column h1 span{color:#059669}
-.sub-intro{font-size:15px;color:#64748b;margin-bottom:24px;line-height:1.5}
-.desc-card{background:#fff;border:1px solid #e2e8f0;border-left:5px solid #059669;border-radius:20px;padding:24px;box-shadow:0 12px 30px rgba(15,23,42,.06);transition:opacity .25s ease;margin-bottom:22px}
-.desc-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px}
-.desc-top h2{font-size:21px;color:#0f172a;font-weight:800}
-.loc-pill{background:#ecfdf5;color:#059669;font-size:12px;font-weight:700;padding:4px 12px;border-radius:50px;border:1px solid #a7f3d0}
-.desc-body{font-size:14.5px;color:#475569;line-height:1.65;margin-bottom:14px}
-.tags-wrap{display:flex;flex-wrap:wrap;gap:8px}
-.tag-item{background:#f8fafc;border:1px solid #cbd5e1;color:#334155;font-size:12px;font-weight:600;padding:5px 11px;border-radius:8px}
-.controls-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.ctrl-btn{background:#059669;color:#fff;border:none;width:44px;height:44px;border-radius:50%;font-size:18px;font-weight:700;cursor:pointer;transition:background .2s,transform .15s;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 15px rgba(5,150,105,.25)}
-.ctrl-btn:hover{background:#047857;transform:scale(1.06)}
-.dots-list{display:flex;gap:6px;flex-wrap:wrap}
-.dot-btn{width:9px;height:9px;border-radius:50%;background:#cbd5e1;cursor:pointer;transition:all .3s}
-.dot-btn.active{width:24px;border-radius:10px;background:#059669}
-footer{background:#0f172a;color:#94a3b8;text-align:center;padding:26px 20px;font-size:14px}
-footer strong{color:#fff}
-@media(max-width:1050px){
-.showcase-layout{grid-template-columns:1fr;padding:20px 0 40px}
-.arc-container{height:440px;max-width:650px}
-.arc-item.pos-0{width:360px;height:380px;border-radius:0 190px 190px 0}
-.arc-item.pos-1{left:285px;top:25px;width:74px;height:74px}
-.arc-item.pos-2{left:345px;top:115px;width:82px;height:82px}
-.arc-item.pos-3{left:348px;top:225px;width:82px;height:82px}
-.arc-item.pos-4{left:290px;top:325px;width:74px;height:74px}
-.arc-item.pos-5{left:200px;top:375px;width:62px;height:62px}
-.arc-item.pos-6,.arc-item.pos-7,.arc-item.pos-8,.arc-item.pos-9{opacity:0;pointer-events:none}
-.arc-item.pos-10{left:200px;top:0px;width:62px;height:62px}
-.info-column{padding:0 5%;max-width:100%}
-}
-@media(max-width:520px){
-.arc-container{height:350px}
-.arc-item.pos-0{width:265px;height:290px;border-radius:0 145px 145px 0}
-.arc-item.pos-1{left:215px;top:20px;width:58px;height:58px}
-.arc-item.pos-2{left:255px;top:92px;width:64px;height:64px}
-.arc-item.pos-3{left:255px;top:180px;width:64px;height:64px}
-.arc-item.pos-4{left:212px;top:255px;width:58px;height:58px}
-.arc-item.pos-5,.arc-item.pos-10{opacity:0;pointer-events:none}
-.arc-badge{left:14px;bottom:22px;padding:8px 12px;max-width:210px}
-.arc-badge strong{font-size:14px}
-.info-column h1{font-size:28px}
-}
-  .floating-social{position:fixed;right:20px;bottom:28px;display:flex;flex-direction:column;gap:14px;z-index:9999}
-.float-btn{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;box-shadow:0 8px 22px rgba(15,23,42,.25);transition:transform .25s ease,box-shadow .25s ease;position:relative}
-.float-btn:hover{transform:scale(1.1) translateY(-2px);box-shadow:0 12px 28px rgba(15,23,42,.35)}
-.float-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
-.float-wa{background:#25d366;animation:waPulse 2.2s infinite}
-@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-.float-label{position:absolute;right:66px;background:#0f172a;color:#fff;font-size:12px;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s ease;box-shadow:0 4px 12px rgba(0,0,0,.15)}
-.float-btn:hover .float-label{opacity:1}
-@media(max-width:520px){.floating-social{right:14px;bottom:20px;gap:12px}.float-btn{width:48px;height:48px}}
+:root{--ink:#17231e;--muted:#5c6b63;--green:#0b3d2e;--green2:#116149;--cream:#faf7ef;--sand:#f1e9d8;--gold:#e8b84b;--line:#e2ded2;--wa:#1faa55;--radius:20px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Inter,ui-sans-system,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+img{max-width:100%;display:block}a{color:inherit} .wrap{width:min(1180px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;gap:28px} .brand{font-size:1.45rem;font-weight:850;letter-spacing:-.04em;text-decoration:none;color:var(--green);white-space:nowrap} .brand span{color:#c78d16}
+nav.links{display:flex;gap:24px;margin-left:auto} nav.links a{text-decoration:none;font-weight:650;font-size:.95rem} nav.links a:hover{color:var(--green2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff!important;text-decoration:none;font-weight:780;padding:14px 22px;border-radius:999px;border:1px solid var(--wa);cursor:pointer;font-size:1rem}
+.btn:hover{filter:brightness(.94)} .btn.small{padding:10px 16px;font-size:.92rem} .btn.dark{background:var(--green);border-color:var(--green)} .btn.light{background:#fff;color:var(--green)!important;border-color:#fff} .btn.ghost{background:transparent;color:var(--green)!important;border-color:#b9cdc2}
+.hero{position:relative;min-height:720px;display:flex;align-items:flex-end;color:#fff;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;z-index:-2}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,32,24,.88) 0%,rgba(5,32,24,.68) 46%,rgba(5,32,24,.12) 78%),linear-gradient(0deg,rgba(5,32,24,.55),transparent 45%)}
+.hero .wrap{padding:120px 0 72px} .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:850;color:var(--gold)}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:.98;letter-spacing:-.055em;max-width:760px;margin:18px 0 22px} h1 em{font-family:Georgia,serif;font-weight:500;color:#f4d98b}
+.hero p.lead{font-size:clamp(1.05rem,2vw,1.28rem);max-width:620px;color:#edf4ef} .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-note{margin-top:18px;font-size:.92rem;color:#d8e6dd}
+.quote{margin-top:-34px;position:relative;z-index:5} .quote form{background:#fff;border:1px solid var(--line);box-shadow:0 24px 60px rgba(11,61,46,.14);border-radius:24px;padding:22px;display:grid;grid-template-columns:1.4fr 1fr .8fr auto;gap:14px;align-items:end}
+label{font-size:.82rem;font-weight:780;color:var(--green)} input,select{width:100%;margin-top:6px;padding:13px 14px;border:1px solid #cfd8d1;border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+section{padding:92px 0} .head{max-width:760px;margin-bottom:42px} .head.center{margin-inline:auto;text-align:center}
+h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.045em;color:var(--green);margin:12px 0 14px} .head p{color:var(--muted);font-size:1.06rem}
+.trust{padding:70px 0 10px} .trustgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px} .trust article{border-top:3px solid var(--gold);padding-top:18px} .trust h3{font-size:1.08rem;margin-bottom:7px} .trust p,.card p{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px} .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card:hover{box-shadow:0 20px 45px rgba(11,61,46,.10)} .feat img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover} .pad{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.loc{color:#a9760c!important;font-size:.78rem;font-weight:850;letter-spacing:.1em;text-transform:uppercase} h3{line-height:1.2;letter-spacing:-.02em;font-size:1.28rem}
+.cardfoot{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:center} .cardfoot span{font-size:.85rem;color:var(--muted);max-width:130px;line-height:1.35}
+.darksec{background:var(--green);color:#fff} .darksec h2{color:#fff} .darksec .head p{color:#cfe0d6}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:-14px 0 28px} .filters button{font:inherit;font-weight:720;padding:9px 16px;border-radius:999px;border:1px solid #47705f;background:transparent;color:#e7f0ea;cursor:pointer} .filters button[aria-pressed=true]{background:var(--gold);color:#173126;border-color:var(--gold)}
+.dest{background:#103f30;border-color:#245845;color:#fff} .dest p{color:#c9d9d0} .tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 8px} .tags li{font-size:.78rem;font-weight:700;background:rgba(255,255,255,.09);padding:5px 9px;border-radius:999px}
+.textlink{margin-top:auto;color:#f4d98b;font-weight:820;text-decoration:none} [hidden]{display:none!important}
+.num{font-family:Georgia,serif;font-size:1.6rem;color:#c78d16} .check{list-style:none;padding:0;margin:4px 0 14px} .check li{padding:6px 0 6px 26px;position:relative;color:#405149} .check li:before{content:"✓";position:absolute;left:0;color:var(--green2);font-weight:900} .serv .btn{margin-top:auto;align-self:flex-start}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center} .split img{border-radius:28px;aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.steps{display:grid;gap:0;margin-top:28px} .step{display:grid;grid-template-columns:54px 1fr;gap:18px;padding:20px 0;border-top:1px solid var(--line)} .step b{width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center} .step p{color:var(--muted)}
+.season{padding:0} .seasonbox{background:linear-gradient(120deg,#123f30,#176149);color:#fff;border-radius:28px;padding:42px;display:flex;justify-content:space-between;gap:30px;align-items:center} .seasonbox h2{color:#fff;font-size:2.2rem} .seasonbox p{color:#d6e6dc;max-width:650px}
+.gallery{columns:3;column-gap:16px} .gallery figure{break-inside:avoid;margin:0 0 16px;border-radius:18px;overflow:hidden;background:#ddd} .gallery img{width:100%;height:auto}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:12px} summary{font-weight:800;cursor:pointer} details p{color:var(--muted);margin-top:10px}
+.final{background:var(--sand);text-align:center} .final h2{max-width:760px;margin-inline:auto}
+footer{background:#07251c;color:#c7d7ce;padding:64px 0 30px} .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px} footer h3{color:#fff;margin-bottom:14px} footer a{display:block;color:#c7d7ce;text-decoration:none;padding:4px 0} .copy{border-top:1px solid #1d4638;margin-top:42px;padding-top:20px;font-size:.9rem}
+.floatwa{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:900px){nav.links{display:none} .nav .btn{margin-left:auto} .grid3{grid-template-columns:1fr 1fr} .trustgrid{grid-template-columns:1fr 1fr} .quote form{grid-template-columns:1fr 1fr} .split{grid-template-columns:1fr} .gallery{columns:2} .foot{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){section{padding:68px 0} .hero{min-height:680px} .hero>img{object-position:38% center} .hero:before{background:linear-gradient(0deg,rgba(5,32,24,.92) 8%,rgba(5,32,24,.55) 58%,rgba(5,32,24,.12))} .hero .wrap{padding:180px 0 64px} .grid3,.trustgrid,.quote form,.foot{grid-template-columns:1fr} .quote{margin-top:-20px} .seasonbox{padding:30px 24px;flex-direction:column;align-items:flex-start} .nav{height:66px} .nav .btn{padding:10px 14px;font-size:.9rem} .brand{font-size:1.25rem} .actions .btn{width:100%} h1{font-size:2.55rem}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="#">Gita<span>Vacation</span></a>
+<nav class="links" aria-label="Navigasi utama"><a href="#paket">Paket</a><a href="#destinasi">Destinasi</a><a href="#layanan">Layanan</a><a href="#galeri">Galeri</a><a href="#faq">FAQ</a></nav>
+<a class="btn small" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20konsultasi%20perjalanan.%0ATujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20" target="_blank" rel="noopener">Chat WhatsApp</a></div></header>
+<main>
+<section class="hero" style="padding:0"><img src="assets/hero-bromo.webp" alt="Rombongan tamu Gita Vacation berfoto bersama di kawasan Gunung Bromo" width="1920" height="1080" fetchpriority="high">
+<div class="wrap"><p class="eyebrow">Jogja · Dieng · Bromo · Bandung</p><h1>Liburan seru, <em>tinggal berangkat.</em></h1>
+<p class="lead">Paket wisata, gathering, outbound, transport, tiket, sampai penginapan — kami bantu rancang dalam satu pintu, mengikuti rute, peserta, dan anggaran Anda.</p>
+<div class="actions"><a class="btn" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20konsultasi%20perjalanan.%0ATujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20" target="_blank" rel="noopener">Konsultasi via WhatsApp</a><a class="btn light" href="#paket">Lihat paket unggulan</a></div>
+<p class="hero-note">Foto dokumentasi perjalanan tamu Gita Vacation di Bromo.</p></div></section>
 
-  .services-section{max-width:1180px;margin:0 auto;padding:70px 5% 80px;background:#ffffff}
-.sec-head{text-align:center;max-width:680px;margin:0 auto 45px}
-.sec-badge{display:inline-block;background:#d1fae5;color:#065f46;font-size:12px;font-weight:700;padding:5px 14px;border-radius:50px;margin-bottom:10px;letter-spacing:.5px}
-.sec-head h2{font-size:32px;color:#0f172a;font-weight:800;margin-bottom:10px}
-.sec-head p{font-size:15.5px;color:#475569;line-height:1.6}
-.srv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:24px}
-.srv-card{background:#f8fafc;border:1px solid #e2e8f0;border-radius:20px;padding:28px 24px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
-.srv-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(15,23,42,.08);border-color:#059669;background:#ffffff}
-.srv-icon{width:54px;height:54px;border-radius:14px;background:#d1fae5;color:#059669;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:18px}
-.srv-card h3{font-size:20px;color:#0f172a;font-weight:800;margin-bottom:10px}
-.srv-card p{font-size:14.5px;color:#475569;line-height:1.6;margin-bottom:16px}
-.srv-list{list-style:none;margin-bottom:22px;font-size:13.5px;color:#334155}
-.srv-list li{margin-bottom:7px;padding-left:20px;position:relative}
-.srv-list li::before{content:"✓";position:absolute;left:0;color:#059669;font-weight:800}
-.srv-btn{display:block;text-align:center;background:#059669;color:#ffffff;font-weight:700;font-size:14px;padding:12px 18px;border-radius:12px;text-decoration:none;transition:background .2s ease}
-.srv-btn:hover{background:#047857}
+<div class="wrap quote"><form id="quoteForm" aria-label="Minta penawaran perjalanan">
+<div><label for="tujuan">Mau ke mana?</label><input id="tujuan" name="tujuan" placeholder="Contoh: Bromo, Dieng, gathering di Lembang" required></div>
+<div><label for="tanggal">Tanggal berangkat</label><input id="tanggal" name="tanggal" type="date"></div>
+<div><label for="peserta">Jumlah peserta</label><input id="peserta" name="peserta" type="number" min="1" placeholder="Contoh: 12"></div>
+<button class="btn dark" type="submit">Minta penawaran</button></form></div>
 
-  .why-hero{background:linear-gradient(135deg,#064e3b 0%,#059669 55%,#10b981 100%);color:#ffffff;padding:65px 5% 75px;position:relative;overflow:hidden}
-.why-wrap{max-width:1160px;margin:0 auto}
-.why-top{text-align:center;max-width:780px;margin:0 auto 48px}
-.why-pill{display:inline-block;background:rgba(255,255,255,0.18);border:1px solid rgba(255,255,255,0.35);color:#ecfdf5;font-size:12.5px;font-weight:700;padding:6px 16px;border-radius:50px;margin-bottom:14px;letter-spacing:.6px}
-.why-top h2{font-size:34px;font-weight:800;line-height:1.25;margin-bottom:16px}
-.why-top h2 span{color:#fde68a}
-.why-top p{font-size:16px;color:#ecfdf5;line-height:1.7;opacity:.95}
-.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.why-box{background:rgba(255,255,255,0.12);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.22);border-radius:18px;padding:24px 20px;transition:transform .25s ease,background .25s ease}
-.why-box:hover{transform:translateY(-4px);background:rgba(255,255,255,0.18)}
-.why-num{font-size:28px;margin-bottom:12px;display:block}
-.why-box h3{font-size:18px;font-weight:700;margin-bottom:8px;color:#ffffff}
-.why-box p{font-size:14px;color:#d1fae5;line-height:1.6}
-@media(max-width:600px){.why-hero{padding:48px 5% 55px}.why-top h2{font-size:26px}}
+<section class="trust"><div class="wrap"><div class="trustgrid">
+<article><h3>Harga jujur &amp; transparan</h3><p>Rincian fasilitas, tiket, dan akomodasi dijelaskan terbuka sebelum Anda memutuskan.</p></article>
+<article><h3>Itinerary bebas diatur</h3><p>Keluarga, honeymoon, sekolah, komunitas, atau gathering kantor — rute mengikuti kebutuhan.</p></article>
+<article><h3>Armada &amp; crew ramah</h3><p>Transportasi bersih dan terawat, dengan pengemudi yang menguasai rute perjalanan.</p></article>
+<article><h3>Satu pintu, tanpa ribet</h3><p>Transport, tiket, hotel, villa, dan kegiatan bisa diurus dalam satu konsultasi.</p></article>
+</div></div></section>
 
-</style>
-</head>
-<body>
-<header>
-<div class="brand">Gita<span>Vacation</span></div>
-<div class="status-badge">Official Website</div>
-</header>
-<main class="showcase-layout">
-<div class="arc-container" id="arcStage">
-<div class="arc-item pos-0" data-idx="0"><img src="Mountain Prau.jpg" alt="Gunung Prau"><div class="arc-badge"><small>Dieng Plateau</small><strong>Eksplorasi Gunung Prau</strong></div></div>
-<div class="arc-item pos-1" data-idx="1"><img src="sunrise-lava-tour-merapi.jpg" alt="Merapi"><div class="arc-badge"><small>Yogyakarta</small><strong>Sunrise Lava Tour Merapi</strong></div></div>
-<div class="arc-item pos-2" data-idx="2"><img src="Obelix-Sea-View-Gunung-Kidul.png" alt="Obelix"><div class="arc-badge"><small>Gunung Kidul</small><strong>Obelix Sea View Jogja</strong></div></div>
-<div class="arc-item pos-3" data-idx="3"><img src="grafika-cikole-lembang.jpg" alt="Grafika Cikole"><div class="arc-badge"><small>Lembang, Bandung</small><strong>Grafika Cikole Lembang</strong></div></div>
-<div class="arc-item pos-4" data-idx="4"><img src="Dieng _ Mountain Sunrise.jpg" alt="Dieng"><div class="arc-badge"><small>Wonosobo</small><strong>Golden Sunrise Dieng</strong></div></div>
-<div class="arc-item pos-5" data-idx="5"><img src="Heha sky.jpg" alt="HeHa Sky"><div class="arc-badge"><small>Patuk, Jogja</small><strong>HeHa Sky View Yogyakarta</strong></div></div>
-<div class="arc-item pos-6" data-idx="6"><img src="Mont Bromo Indonésie _ Volcan Java lever soleil.jpg" alt="Bromo"><div class="arc-badge"><small>Jawa Timur</small><strong>Eksotisme Gunung Bromo</strong></div></div>
-<div class="arc-item pos-7" data-idx="7"><img src="PENGINAPAN2 DAMAE CIKOLE.jpg" alt="Damae Cikole"><div class="arc-badge"><small>Cikole, Lembang</small><strong>Penginapan Alam Damae</strong></div></div>
-<div class="arc-item pos-8" data-idx="8"><img src="fun ofroad1.jpg" alt="Offroad"><div class="arc-badge"><small>Petualangan</small><strong>Fun Offroad Land Rover</strong></div></div>
-<div class="arc-item pos-9" data-idx="9"><img src="fun game lembang.webp" alt="Fun Game"><div class="arc-badge"><small>Outbound</small><strong>Fun Game &amp; Team Building</strong></div></div>
-<div class="arc-item pos-10" data-idx="10"><img src="sewa-mobil-jogja-paket.jpg" alt="Sewa Mobil"><div class="arc-badge"><small>Transportasi</small><strong>Paket Sewa Mobil &amp; Driver</strong></div></div>
-</div>
-<div class="info-column">
-<span class="welcome-tag">JELAJAHI DESTINASI IMPIAN</span>
-<h1>Liburan Berkesan Bersama <span>Gita Vacation</span></h1>
-<p class="sub-intro">Klik lingkaran wisata di tepi lengkungan gambar atau gunakan tombol panah untuk memutar pilihan destinasi.</p>
-<div class="desc-card" id="descCard">
-<div class="desc-top"><h2 id="dTitle">Eksplorasi Gunung Prau</h2><span class="loc-pill" id="dLoc">📍 Dieng, Jawa Tengah</span></div>
-<p class="desc-body" id="dText">Nikmati pesona negeri di atas awan dari puncak Gunung Prau dengan panorama lautan awan pagi hari dan pemandangan megah deretan gunung di Jawa Tengah. Cocok untuk pendakian santai maupun wisata alam bersama rombongan.</p>
-<div class="tags-wrap" id="dTags"><span class="tag-item">✓ Pemandu Lokal</span><span class="tag-item">✓ Spot Golden Sunrise</span><span class="tag-item">✓ Dokumentasi Foto</span></div>
-</div>
-<div class="controls-bar">
-<button type="button" class="ctrl-btn" id="btnPrev" aria-label="Sebelumnya">&#10094;</button>
-<div class="dots-list" id="dotsList"></div>
-<button type="button" class="ctrl-btn" id="btnNext" aria-label="Berikutnya">&#10095;</button>
-</div>
-</div>
+<!-- SECTION MUSIMAN: hapus blok ini setelah libur akhir tahun -->
+<section class="season"><div class="wrap"><div class="seasonbox"><div><p class="eyebrow">Libur akhir tahun</p><h2>Libur akhir tahun, tinggal berangkat.</h2><p>Paket wisata Jogja, Dieng, Bromo &amp; Bandung dengan itinerary custom, harga transparan, dan transport + penginapan dalam satu pintu. Tanggal favorit cepat penuh — tanyakan ketersediaannya dulu.</p></div><a class="btn light" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20libur%20akhir%20tahun.%0ATujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20" target="_blank" rel="noopener">Tanya paket akhir tahun</a></div></div></section>
+<!-- /SECTION MUSIMAN -->
+
+<section id="paket"><div class="wrap"><div class="head"><p class="eyebrow">Paket unggulan</p><h2>Perjalanan yang benar-benar kami jalankan.</h2><p>Semua foto di halaman ini dokumentasi Gita Vacation sendiri, bukan foto stok. Harga kami hitungkan berdasarkan tanggal, titik berangkat, jumlah peserta, dan fasilitas — jadi tidak ada harga asal tempel.</p></div>
+<div class="grid3"><article class="card feat"><img src="assets/paket-bromo.webp" alt="Rombongan tamu Gita Vacation berfoto di kawasan Gunung Bromo" loading="lazy" width="960" height="600"><div class="pad"><p class="loc">Bromo Tengger Semeru</p><h3>Eksotisme Gunung Bromo</h3><p>Sunrise Penanjakan, lautan pasir, kawah Bromo, dan savana — dirancang mengikuti jumlah peserta dan titik berangkat Anda.</p><div class="cardfoot"><span>Harga sesuai peserta &amp; rute</span><a class="btn small" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Eksotisme%20Gunung%20Bromo.%0ATujuan%3A%20Eksotisme%20Gunung%20Bromo%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya harga</a></div></div></article><article class="card feat"><img src="assets/paket-merapi-jeep.webp" alt="Rombongan tamu di atas Jeep saat wisata jeep bersama Gita Vacation" loading="lazy" width="960" height="600"><div class="pad"><p class="loc">Yogyakarta</p><h3>Sunrise Lava Tour Merapi</h3><p>Jeep 4x4 menyusuri jalur lahar Merapi, Museum Sisa Hartaku, Batu Alien, sampai Kali Kuning.</p><div class="cardfoot"><span>Harga sesuai peserta &amp; rute</span><a class="btn small" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Sunrise%20Lava%20Tour%20Merapi.%0ATujuan%3A%20Sunrise%20Lava%20Tour%20Merapi%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya harga</a></div></div></article><article class="card feat"><img src="assets/paket-outbound-pinus.webp" alt="Peserta gathering berfoto bersama di hutan pinus" loading="lazy" width="960" height="600"><div class="pad"><p class="loc">Bandung & Lembang</p><h3>Outbound & Gathering</h3><p>Fun game dan team building di alam terbuka untuk perusahaan, sekolah, dan komunitas — konsepnya bisa disesuaikan.</p><div class="cardfoot"><span>Harga sesuai peserta &amp; rute</span><a class="btn small" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Outbound%20%26%20Gathering.%0ATujuan%3A%20Outbound%20%26%20Gathering%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya harga</a></div></div></article><article class="card feat"><img src="assets/paket-offroad-jeep.webp" alt="Konvoi jeep membawa rombongan tamu di jalur tanah perbukitan" loading="lazy" width="960" height="600"><div class="pad"><p class="loc">Petualangan</p><h3>Fun Offroad</h3><p>Trek hutan dan perbukitan dengan armada tangguh dan pendamping berpengalaman.</p><div class="cardfoot"><span>Harga sesuai peserta &amp; rute</span><a class="btn small" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Fun%20Offroad.%0ATujuan%3A%20Fun%20Offroad%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya harga</a></div></div></article><article class="card feat"><img src="assets/layanan-bus.webp" alt="Bus pariwisata dan rombongan peserta kegiatan" loading="lazy" width="960" height="600"><div class="pad"><p class="loc">Rombongan</p><h3>Study Tour & Sewa Bus</h3><p>Medium sampai big bus untuk study tour, ziarah, dan rombongan besar — satu pintu dengan rute dan konsumsinya bila dibutuhkan.</p><div class="cardfoot"><span>Harga sesuai peserta &amp; rute</span><a class="btn small" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Study%20Tour%20%26%20Sewa%20Bus.%0ATujuan%3A%20Study%20Tour%20%26%20Sewa%20Bus%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya harga</a></div></div></article><article class="card feat"><img src="assets/layanan-penginapan.webp" alt="Kolam renang dan area santai penginapan bernuansa alam" loading="lazy" width="960" height="600"><div class="pad"><p class="loc">Menginap</p><h3>Hotel, Villa & Penginapan Alam</h3><p>Pilihan menginap untuk keluarga dan rombongan, kami bantu sesuaikan lokasi dan kapasitasnya.</p><div class="cardfoot"><span>Harga sesuai peserta &amp; rute</span><a class="btn small" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Hotel%2C%20Villa%20%26%20Penginapan%20Alam.%0ATujuan%3A%20Hotel%2C%20Villa%20%26%20Penginapan%20Alam%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya harga</a></div></div></article></div></div></section>
+
+<section id="destinasi" class="darksec"><div class="wrap"><div class="head"><p class="eyebrow">Destinasi &amp; pengalaman</p><h2>Pilih tujuan, kami susun rutenya.</h2><p>Sebelas pilihan yang bisa berdiri sendiri atau digabung menjadi itinerary beberapa hari.</p></div>
+<div class="filters" role="group" aria-label="Saring destinasi"><button data-f="all" aria-pressed="true">Semua</button><button data-f="jogja" aria-pressed="false">Jogja</button><button data-f="dieng" aria-pressed="false">Dieng</button><button data-f="bandung" aria-pressed="false">Bandung &amp; Lembang</button><button data-f="bromo" aria-pressed="false">Bromo</button></div>
+<div class="grid3"><article class="card dest" data-region="dieng"><div class="pad"><p class="loc">Dieng, Jawa Tengah</p><h3>Eksplorasi Gunung Prau</h3><p>Negeri di atas awan dari puncak Gunung Prau — lautan awan pagi hari dan deretan gunung Jawa Tengah. Cocok untuk pendakian santai maupun wisata alam bersama rombongan.</p><ul class="tags"><li>Pemandu lokal</li><li>Golden sunrise</li><li>Dokumentasi foto</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Eksplorasi%20Gunung%20Prau.%0ATujuan%3A%20Eksplorasi%20Gunung%20Prau%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="jogja"><div class="pad"><p class="loc">Kaliurang, Yogyakarta</p><h3>Sunrise Lava Tour Merapi</h3><p>Menyusuri jalur bekas aliran lahar Gunung Merapi dengan Jeep 4x4 terbuka — Museum Sisa Hartaku, Batu Alien, dan manuver seru di Kali Kuning.</p><ul class="tags"><li>Jeep 4x4 privat</li><li>Driver berpengalaman</li><li>Tiket kawasan</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Sunrise%20Lava%20Tour%20Merapi.%0ATujuan%3A%20Sunrise%20Lava%20Tour%20Merapi%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="jogja"><div class="pad"><p class="loc">Gunung Kidul, Yogyakarta</p><h3>Obelix Sea View Jogja</h3><p>Wisata tebing pinggir laut menghadap Samudra Hindia, dengan spot foto modern, kolam infinity, dan senja yang memukau.</p><ul class="tags"><li>Sunset laut</li><li>Spot foto ikonik</li><li>Cocok keluarga</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Obelix%20Sea%20View%20Jogja.%0ATujuan%3A%20Obelix%20Sea%20View%20Jogja%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="bandung"><div class="pad"><p class="loc">Lembang, Bandung Barat</p><h3>Grafika Cikole Lembang</h3><p>Kawasan wisata di sejuknya hutan pinus kaki Tangkuban Perahu — rekreasi keluarga, kuliner Sunda, dan wahana alam terbuka.</p><ul class="tags"><li>Hutan pinus</li><li>Wisata keluarga</li><li>Kuliner lokal</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Grafika%20Cikole%20Lembang.%0ATujuan%3A%20Grafika%20Cikole%20Lembang%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="dieng"><div class="pad"><p class="loc">Wonosobo & Banjarnegara</p><h3>Golden Sunrise Dieng Plateau</h3><p>Bukit Sikunir, Telaga Warna, Kawah Sikidang, dan kompleks Candi Arjuna dalam suasana kabut pegunungan.</p><ul class="tags"><li>Bukit Sikunir</li><li>Telaga & kawah</li><li>Budaya & alam</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Golden%20Sunrise%20Dieng%20Plateau.%0ATujuan%3A%20Golden%20Sunrise%20Dieng%20Plateau%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="jogja"><div class="pad"><p class="loc">Patuk, Gunung Kidul</p><h3>HeHa Sky View Yogyakarta</h3><p>Panorama gemerlap kota Yogyakarta dari ketinggian — teras kaca, taman santai, dan beragam kuliner.</p><ul class="tags"><li>Sky glass</li><li>Pemandangan kota</li><li>Area santai</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20HeHa%20Sky%20View%20Yogyakarta.%0ATujuan%3A%20HeHa%20Sky%20View%20Yogyakarta%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="bromo"><div class="pad"><p class="loc">Bromo Tengger Semeru</p><h3>Eksotisme Gunung Bromo</h3><p>Matahari terbit dari Penanjakan, lautan pasir dengan Jeep Hardtop, kawah Bromo, dan savana Bukit Teletubbies.</p><ul class="tags"><li>Sunrise Penanjakan</li><li>Kawah Bromo</li><li>Bukit Teletubbies</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Eksotisme%20Gunung%20Bromo.%0ATujuan%3A%20Eksotisme%20Gunung%20Bromo%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="bandung"><div class="pad"><p class="loc">Cikole, Lembang</p><h3>Penginapan Alam Damae Cikole</h3><p>Akomodasi bernuansa alam yang tenang untuk keluarga besar maupun peserta gathering perusahaan.</p><ul class="tags"><li>Asri & tenang</li><li>Kapasitas rombongan</li><li>Dekat wisata Lembang</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Penginapan%20Alam%20Damae%20Cikole.%0ATujuan%3A%20Penginapan%20Alam%20Damae%20Cikole%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="bandung"><div class="pad"><p class="loc">Cikole & Sukawana, Lembang</p><h3>Fun Offroad Land Rover</h3><p>Trek lumpur, tanjakan, dan jalan berbatu di tengah hutan dengan armada offroad klasik yang tangguh.</p><ul class="tags"><li>Armada offroad</li><li>Jalur hutan</li><li>Instruktur</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Fun%20Offroad%20Land%20Rover.%0ATujuan%3A%20Fun%20Offroad%20Land%20Rover%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="bandung"><div class="pad"><p class="loc">Lembang & Bandung</p><h3>Fun Game & Team Building</h3><p>Outbound interaktif untuk mempererat tim perusahaan, sekolah, dan komunitas di alam terbuka.</p><ul class="tags"><li>Instruktur outbound</li><li>Peralatan lengkap</li><li>Konsep fleksibel</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Fun%20Game%20%26%20Team%20Building.%0ATujuan%3A%20Fun%20Game%20%26%20Team%20Building%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article><article class="card dest" data-region="jogja"><div class="pad"><p class="loc">Yogyakarta & sekitarnya</p><h3>Sewa Mobil & Driver Wisata</h3><p>Armada bersih dan terawat dengan pengemudi ramah yang menguasai rute wisata lokal.</p><ul class="tags"><li>Armada bersih</li><li>Driver ramah</li><li>Rute fleksibel</li></ul><a class="textlink" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20paket%20Sewa%20Mobil%20%26%20Driver%20Wisata.%0ATujuan%3A%20Sewa%20Mobil%20%26%20Driver%20Wisata%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20pilihan%20rute%20dan%20harganya.%20Terima%20kasih." target="_blank" rel="noopener">Minta penawaran paket ini →</a></div></article></div></div></section>
+
+<section id="layanan"><div class="wrap"><div class="head center"><p class="eyebrow">Layanan lengkap</p><h2>Satu konsultasi, semua kebutuhan perjalanan.</h2><p>Dari rencana liburan keluarga dan gathering perusahaan sampai transportasi dan akomodasi di seluruh Indonesia.</p></div>
+<div class="grid3"><article class="card serv"><div class="pad"><span class="num">01</span><h3>Paket Wisata & Gathering</h3><p>Liburan privat maupun rombongan ke Jogja, Dieng, Bromo, Bandung, dan Bali dengan jadwal fleksibel.</p><ul class="check"><li>Private trip & open trip domestik</li><li>Outbound & team building</li><li>Pemandu wisata & dokumentasi</li></ul><a class="btn small ghost" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20layanan%20Paket%20Wisata%20%26%20Gathering.%0AKebutuhan/tujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20dan%20penawarannya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya layanan ini</a></div></article><article class="card serv"><div class="pad"><span class="num">02</span><h3>Sewa Mobil & Isuzu ELF</h3><p>Armada bersih, wangi, dan terawat untuk keluarga maupun rombongan kecil, dengan pengemudi berpengalaman.</p><ul class="check"><li>City car, Avanza, Innova Reborn & Zenix</li><li>Isuzu ELF 12–19 seat</li><li>Toyota Hiace Commuter & Premio</li></ul><a class="btn small ghost" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20layanan%20Sewa%20Mobil%20%26%20Isuzu%20ELF.%0AKebutuhan/tujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20dan%20penawarannya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya layanan ini</a></div></article><article class="card serv"><div class="pad"><span class="num">03</span><h3>Sewa Bus Pariwisata</h3><p>Transportasi nyaman untuk study tour, ziarah, dan rombongan besar perusahaan.</p><ul class="check"><li>Medium bus 31–33 seat</li><li>Big bus 45–59 seat</li><li>AC, TV LED, karaoke & reclining seat</li></ul><a class="btn small ghost" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20layanan%20Sewa%20Bus%20Pariwisata.%0AKebutuhan/tujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20dan%20penawarannya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya layanan ini</a></div></article><article class="card serv"><div class="pad"><span class="num">04</span><h3>Pemesanan Tiket Pesawat</h3><p>Tiket domestik dan internasional dengan pilihan maskapai lengkap, proses cepat tanpa ribet.</p><ul class="check"><li>Semua maskapai</li><li>Perorangan & grup</li><li>Bantuan reschedule & bagasi</li></ul><a class="btn small ghost" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20layanan%20Pemesanan%20Tiket%20Pesawat.%0AKebutuhan/tujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20dan%20penawarannya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya layanan ini</a></div></article><article class="card serv"><div class="pad"><span class="num">05</span><h3>Pemesanan Tiket Kereta Api</h3><p>Tiket kereta jarak jauh berbagai kelas untuk bisnis maupun liburan keluarga.</p><ul class="check"><li>Ekonomi sampai Luxury</li><li>Kereta wisata & kereta cepat</li><li>Pilihan kursi</li></ul><a class="btn small ghost" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20layanan%20Pemesanan%20Tiket%20Kereta%20Api.%0AKebutuhan/tujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20dan%20penawarannya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya layanan ini</a></div></article><article class="card serv"><div class="pad"><span class="num">06</span><h3>Reservasi Hotel & Villa</h3><p>Hotel berbintang, resort, villa keluarga, dan penginapan rombongan di lokasi strategis.</p><ul class="check"><li>Hotel bintang 1–5</li><li>Villa & penginapan rombongan</li><li>Konfirmasi cepat</li></ul><a class="btn small ghost" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20tanya%20layanan%20Reservasi%20Hotel%20%26%20Villa.%0AKebutuhan/tujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20%0AMohon%20info%20dan%20penawarannya.%20Terima%20kasih." target="_blank" rel="noopener">Tanya layanan ini</a></div></article></div></div></section>
+
+<section style="background:#fff"><div class="wrap split"><img src="assets/gathering-indoor.webp" alt="Peserta gathering mengikuti acara bersama Gita Vacation" loading="lazy" width="960" height="720">
+<div><p class="eyebrow">Cara booking</p><h2>Empat langkah, tanpa bolak-balik.</h2><div class="steps">
+<div class="step"><b>1</b><div><h3>Ceritakan rencananya</h3><p>Kirim tujuan, tanggal, jumlah peserta, dan kebutuhan transport atau penginapan lewat WhatsApp.</p></div></div>
+<div class="step"><b>2</b><div><h3>Terima pilihan rute &amp; rincian</h3><p>Kami susun itinerary dan jelaskan fasilitas serta biayanya secara terbuka.</p></div></div>
+<div class="step"><b>3</b><div><h3>Sesuaikan sampai pas</h3><p>Rute, durasi, armada, dan penginapan bisa diubah mengikuti anggaran dan rombongan.</p></div></div>
+<div class="step"><b>4</b><div><h3>Berangkat</h3><p>Setelah sepakat, tim kami bantu siapkan perjalanan dan mendampingi kebutuhan di lapangan sesuai paket.</p></div></div>
+</div><p style="margin-top:24px"><a class="btn" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20konsultasi%20perjalanan.%0ATujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20" target="_blank" rel="noopener">Mulai konsultasi</a></p></div></div></section>
+
+<section id="galeri"><div class="wrap"><div class="head center"><p class="eyebrow">Galeri perjalanan</p><h2>Wajah-wajah yang sudah berangkat bersama kami.</h2><p>Dokumentasi tamu Gita Vacation — jeep, cave tubing, rafting, gathering, study tour, dan liburan keluarga.</p></div>
+<div class="gallery" id="gallery" aria-live="polite"></div></div></section>
+
+<section id="faq" style="background:#fff"><div class="wrap"><div class="head"><p class="eyebrow">Pertanyaan umum</p><h2>Sebelum bertanya harga.</h2></div>
+<details><summary>Kenapa harganya tidak langsung dicantumkan?</summary><p>Karena biaya berubah mengikuti tanggal, titik berangkat, jumlah peserta, pilihan armada, penginapan, dan fasilitas. Kirim tiga hal — tujuan, tanggal, jumlah peserta — lalu kami hitungkan pilihan yang masuk akal, lengkap dengan rinciannya.</p></details>
+<details><summary>Bisa custom itinerary?</summary><p>Bisa. Rute dan jadwal dapat disesuaikan untuk keluarga, honeymoon, sekolah, komunitas, maupun gathering kantor.</p></details>
+<details><summary>Bisa pesan transport saja?</summary><p>Bisa. Mobil, ELF, Hiace, dan bus pariwisata dapat dipesan terpisah, atau sekalian dengan rute wisata, hotel, dan tiket.</p></details>
+<details><summary>Melayani rombongan besar?</summary><p>Ya, termasuk gathering perusahaan, outbound, study tour, dan ziarah. Sampaikan perkiraan peserta dan tanggalnya agar armada serta kegiatannya bisa disiapkan dengan tepat.</p></details>
+<details><summary>Bagaimana cara tercepat menghubungi Gita Vacation?</summary><p>Lewat WhatsApp dari tombol di halaman ini. Pesannya sudah kami siapkan; Anda tinggal melengkapi tanggal dan jumlah peserta.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap"><p class="eyebrow">Rencanakan sekarang</p><h2>Tujuan sudah ada di kepala? Biar kami yang urus sisanya.</h2><p style="color:var(--muted);margin:16px auto 28px;max-width:620px">Kirim tujuan, tanggal, dan jumlah peserta. Kami balas dengan pilihan rute dan rincian yang bisa Anda pertimbangkan.</p><a class="btn" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20konsultasi%20perjalanan.%0ATujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20" target="_blank" rel="noopener">Chat WhatsApp Gita Vacation</a></div></section>
 </main>
-  <section class="why-hero" id="tentang">
-<div class="why-wrap">
-<div class="why-top">
-<span class="why-pill">PARTNER PERJALANAN TERPERCAYA ANDA</span>
-<h2>Mengapa Harus Mempercayakan Liburan Anda Kepada <span>Gita Vacation?</span></h2>
-<p>Liburan seharusnya menjadi momen melepas penat, bukan justru pusing mengurus rute, antrean tiket, atau biaya tak terduga. Bersama <strong>Gita Vacation</strong>, Anda cukup duduk manis dan nikmati setiap detik perjalanan—biarkan tim profesional kami yang merancang segalanya dari awal hingga Anda tiba kembali di rumah dengan senyuman.</p>
-</div>
-<div class="why-grid">
-<div class="why-box">
-<span class="why-num">💎</span>
-<h3>Harga Jujur &amp; Transparan</h3>
-<p>Tidak ada biaya tersembunyi di tengah jalan. Semua rincian fasilitas, tiket, dan akomodasi dijelaskan secara terbuka sesuai anggaran Anda.</p>
-</div>
-<div class="why-box">
-<span class="why-num">🧭</span>
-<h3>Itinerary Bebas Atur (Custom)</h3>
-<p>Mau liburan santai bareng keluarga, honeymoon romantis, atau gathering kantor? Rute dan jadwal perjalanan fleksibel mengikuti keinginan Anda.</p>
-</div>
-<div class="why-box">
-<span class="why-num">🚐</span>
-<h3>Armada Prima &amp; Crew Ramah</h3>
-<p>Didukung pilihan transportasi bersih dan wangi serta pengemudi berpengalaman yang siap menjadi sahabat perjalanan sekaligus fotografer dadakan Anda.</p>
-</div>
-<div class="why-box">
-<span class="why-num">⚡</span>
-<h3>Satu Pintu Serba Praktis</h3>
-<p>Dari tiket pesawat, kereta api, sewa bus/ELF, hingga reservasi hotel berbintang—semua beres dalam satu kali konsultasi tanpa ribet.</p>
-</div>
-</div>
-</div>
-</section>
-
-  <section class="services-section" id="layanan">
-<div class="sec-head">
-<span class="sec-badge">LAYANAN LENGKAP GITA VACATION</span>
-<h2>Solusi Perjalanan &amp; Pariwisata Terpadu</h2>
-<p>Mulai dari rencana liburan keluarga, gathering perusahaan, hingga kebutuhan transportasi dan akomodasi di seluruh Indonesia siap kami layani dengan profesional.</p>
-</div>
-<div class="srv-grid">
-<div class="srv-card">
-<div>
-<div class="srv-icon">🗺️</div>
-<h3>Paket Wisata &amp; Gathering</h3>
-<p>Paket liburan privat maupun rombongan ke berbagai destinasi favorit (Jogja, Dieng, Bromo, Bandung, Bali) dengan jadwal fleksibel.</p>
-<ul class="srv-list">
-<li>Private Trip &amp; Open Trip Domestik</li>
-<li>Paket Outbound &amp; Team Building</li>
-<li>Pemandu Wisata &amp; Dokumentasi</li>
-</ul>
-</div>
-</div>
-<div class="srv-card">
-<div>
-<div class="srv-icon">🚐</div>
-<h3>Sewa Mobil &amp; Isuzu ELF</h3>
-<p>Armada bersih, wangi, dan terawat untuk perjalanan keluarga maupun rombongan kecil dengan pengemudi ramah berpengalaman.</p>
-<ul class="srv-list">
-<li>City Car, Avanza, Innova Reborn &amp; Zenix</li>
-<li>Isuzu ELF Short &amp; Long (12–19 Seat)</li>
-<li>Toyota Hiace Commuter &amp; Premio</li>
-</ul>
-</div>
-</div>
-<div class="srv-card">
-<div>
-<div class="srv-icon">🚌</div>
-<h3>Sewa Bus Pariwisata</h3>
-<p>Solusi transportasi nyaman dan aman untuk study tour sekolah, ziarah, maupun rombongan besar perusahaan.</p>
-<ul class="srv-list">
-<li>Medium Bus (31–33 Seat)</li>
-<li>Big Bus SHD / HDD (45–59 Seat)</li>
-<li>Fasilitas AC, TV LED, Karaoke &amp; Reclining Seat</li>
-</ul>
-</div>
-</div>
-<div class="srv-card">
-<div>
-<div class="srv-icon">✈️</div>
-<h3>Pemesanan Tiket Pesawat</h3>
-<p>Reservasi tiket penerbangan domestik dan internasional dengan pilihan maskapai lengkap serta proses cepat tanpa ribet.</p>
-<ul class="srv-list">
-<li>Semua Maskapai Domestik &amp; Internasional</li>
-<li>Pemesanan Tiket Perorangan &amp; Grup</li>
-<li>Bantuan Reschedule &amp; Tambah Bagasi</li>
-</ul>
-</div>
-</div>
-<div class="srv-card">
-<div>
-<div class="srv-icon">🚆</div>
-<h3>Pemesanan Tiket Kereta Api</h3>
-<p>Kemudahan pemesanan tiket kereta api jarak jauh berbagai kelas untuk perjalanan bisnis maupun liburan keluarga.</p>
-<ul class="srv-list">
-<li>Kelas Ekonomi, Bisnis, Eksekutif &amp; Luxury</li>
-<li>Kereta Wisata &amp; Kereta Cepat</li>
-<li>Pilihan Kursi Sesuai Keinginan</li>
-</ul>
-</div>
-</div>
-<div class="srv-card">
-<div>
-<div class="srv-icon">🏨</div>
-<h3>Reservasi Hotel &amp; Villa</h3>
-<p>Pilihan akomodasi strategis mulai dari hotel berbintang, resort, hingga villa keluarga dan penginapan rombongan.</p>
-<ul class="srv-list">
-<li>Hotel Bintang 1 sampai Bintang 5</li>
-<li>Villa Keluarga &amp; Penginapan Rombongan</li>
-<li>Harga Kompetitif &amp; Konfirmasi Cepat</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-<!-- ==================== MULAI BAGIAN GALERI KEBAHAGIAAN (MARQUEE BERJALAN OTOMATIS) ==================== -->
-<style>
-  .happiness-section {
-    padding: 70px 0;
-    background: linear-gradient(180deg, #ffffff 0%, #f3f9f5 50%, #ffffff 100%);
-    font-family: 'Poppins', 'Segoe UI', sans-serif;
-    text-align: center;
-    overflow: hidden;
-  }
-
-  .happiness-header {
-    max-width: 720px;
-    margin: 0 auto 42px auto;
-    padding: 0 20px;
-  }
-
-  .happiness-badge {
-    display: inline-block;
-    background-color: #e6f4ea;
-    color: #1e7e34;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 6px 16px;
-    border-radius: 50px;
-    margin-bottom: 12px;
-    letter-spacing: 0.5px;
-  }
-
-  .happiness-header h2 {
-    font-size: 32px;
-    color: #1b3b2b;
-    margin: 0 0 12px 0;
-    font-weight: 700;
-  }
-
-  .happiness-header p {
-    font-size: 16px;
-    color: #5a6e63;
-    line-height: 1.6;
-    margin: 0;
-  }
-
-  /* Wrapper Marquee dengan efek pudar halus di pinggir kiri-kanan */
-  .marquee-wrapper {
-    position: relative;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
-  }
-
-  .marquee-row {
-    display: flex;
-    width: max-content;
-    gap: 18px;
-  }
-
-  /* Baris 1 jalan ke kiri, Baris 2 jalan ke kanan */
-  .marquee-row.scroll-left {
-    animation: scrollLeft 45s linear infinite;
-  }
-
-  .marquee-row.scroll-right {
-    animation: scrollRight 48s linear infinite;
-  }
-
-  /* Berhenti otomatis saat kursor menyentuh foto */
-  .marquee-wrapper:hover .marquee-row {
-    animation-play-state: paused;
-  }
-
-  @keyframes scrollLeft {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
-
-  @keyframes scrollRight {
-    0% { transform: translateX(-50%); }
-    100% { transform: translateX(0); }
-  }
-
-  .marquee-card {
-    width: 280px;
-    height: 200px;
-    flex-shrink: 0;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 6px 18px rgba(27, 59, 43, 0.1);
-    background: #fff;
-    cursor: pointer;
-    position: relative;
-    transition: transform 0.35s ease, box-shadow 0.35s ease;
-  }
-
-  .marquee-card:hover {
-    transform: scale(1.05);
-    box-shadow: 0 12px 26px rgba(30, 126, 52, 0.25);
-    z-index: 2;
-  }
-
-  .marquee-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-
-  @media (max-width: 600px) {
-    .happiness-header h2 { font-size: 24px; }
-    .marquee-card { width: 210px; height: 155px; border-radius: 12px; }
-    .marquee-wrapper { gap: 12px; }
-    .marquee-row { gap: 12px; }
-  }
-
-  /* Lightbox (Perbesar Foto saat Diklik) */
-  .lightbox-modal {
-    display: none;
-    position: fixed;
-    z-index: 9999;
-    inset: 0;
-    background-color: rgba(0, 0, 0, 0.88);
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-  }
-
-  .lightbox-modal img {
-    max-width: 92%;
-    max-height: 88vh;
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-  }
-
-  .lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 30px;
-    color: #fff;
-    font-size: 38px;
-    font-weight: bold;
-    cursor: pointer;
-  }
-</style>
-
-<section class="happiness-section" id="galeri-tamu">
-  <div class="happiness-header">
-    <span class="happiness-badge">📸 GALERI PERJALANAN</span>
-    <h2>The People Who Shared Their Happiness With Us</h2>
-    <p>Ribuan senyum, cerita seru, dan momen tak terlupakan dari para tamu yang telah mempercayakan perjalanan wisatanya bersama Gita Vacation.</p>
-  </div>
-
-  <div class="marquee-wrapper">
-    <div class="marquee-row scroll-left" id="marqueeRow1"></div>
-    <div class="marquee-row scroll-right" id="marqueeRow2"></div>
-  </div>
-</section>
-
-<div class="lightbox-modal" id="lightboxModal" onclick="closeLightbox()">
-  <span class="lightbox-close">&times;</span>
-  <img id="lightboxImg" src="" alt="Preview Foto">
-</div>
-
+<footer><div class="wrap"><div class="foot">
+<div><a class="brand" style="color:#fff" href="#">Gita<span>Vacation</span></a><p style="margin-top:16px;max-width:360px">Partner perjalanan untuk paket wisata, gathering, outbound, transportasi, tiket, hotel, dan villa.</p></div>
+<div><h3>Jelajahi</h3><a href="#paket">Paket unggulan</a><a href="#destinasi">Destinasi</a><a href="#layanan">Layanan</a><a href="#galeri">Galeri tamu</a></div>
+<div><h3>Hubungi kami</h3><a href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20konsultasi%20perjalanan.%0ATujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20" target="_blank" rel="noopener">WhatsApp +62 851-9638-3417</a><a href="https://instagram.com/gita_vacation" target="_blank" rel="noopener">Instagram @gita_vacation</a><a href="https://gitavacation.com/">gitavacation.com</a></div>
+</div><p class="copy">© 2026 Gita Vacation. Foto pada website ini adalah dokumentasi perjalanan Gita Vacation.</p></div></footer>
+<a class="floatwa" href="https://wa.me/6285196383417?text=Halo%20Gita%20Vacation%2C%20saya%20mau%20konsultasi%20perjalanan.%0ATujuan%3A%20%0ATanggal%3A%20%0AJumlah%20peserta%3A%20" target="_blank" rel="noopener" aria-label="Chat WhatsApp Gita Vacation"><svg width="28" height="28" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-5.824 4.74-10.563 10.564-10.563 2.826 0 5.484 1.101 7.48 3.097 1.995 1.996 3.095 4.653 3.094 7.48-.001 5.825-4.74 10.564-10.564 10.564z"/></svg></a>
 <script>
-  const GITHUB_OWNER = 'gitavacationwisata-prog';
-  const GITHUB_REPO = 'gita-vacation';
-  const FOLDER_PATH = 'foto';
-
-  const FALLBACK_FILES = [
-    'tamu (1).jpeg', 'tamu (1).jpg', 'tamu (2).jpeg', 'tamu (2).jpg',
-    'tamu (3).jpg', 'tamu (4).jpg', 'tamu (5).jpg', 'tamu (6).jpg',
-    'tamu (7).jpg', 'tamu (8).JPG', 'tamu (9).jpg', 'tamu (10).JPG',
-    'tamu (11).JPG', 'tamu (12).JPG', 'tamu (13).JPG', 'tamu (14).jpg',
-    'tamu (15).jpg', 'tamu (16).jpg', 'tamu (17).jpg', 'tamu (18).jpg'
-  ];
-
-  function populateRow(rowElement, urls) {
-    // Gandakan array foto agar animasi berjalan mulus tanpa putus (seamless loop)
-    const loopUrls = [...urls, ...urls];
-    rowElement.innerHTML = '';
-
-    loopUrls.forEach((url, idx) => {
-      const card = document.createElement('div');
-      card.className = 'marquee-card';
-      card.onclick = () => openLightbox(url);
-
-      const img = document.createElement('img');
-      img.src = url;
-      img.alt = 'Dokumentasi Gita Vacation ' + (idx + 1);
-      img.loading = 'lazy';
-
-      card.appendChild(img);
-      rowElement.appendChild(card);
-    });
-  }
-
-  function renderMarqueeGallery(photoUrls) {
-    const mid = Math.ceil(photoUrls.length / 2);
-    const firstHalf = photoUrls.slice(0, mid);
-    const secondHalf = photoUrls.slice(mid);
-
-    populateRow(document.getElementById('marqueeRow1'), firstHalf);
-    populateRow(document.getElementById('marqueeRow2'), secondHalf.length > 0 ? secondHalf : firstHalf);
-  }
-
-   async function loadAutoGallery() {
-    try {
-      const response = await fetch('foto/list.json?v=' + Date.now());
-      if (!response.ok) throw new Error('list.json belum siap');
-
-      const files = await response.json();
-      const imageUrls = files.map(name => `${FOLDER_PATH}/${encodeURIComponent(name)}`);
-
-      if (imageUrls.length > 0) {
-        renderMarqueeGallery(imageUrls);
-      } else {
-        throw new Error('Daftar kosong');
-      }
-    } catch (error) {
-      const fallbackUrls = FALLBACK_FILES.map(name => `${FOLDER_PATH}/${encodeURIComponent(name)}`);
-      renderMarqueeGallery(fallbackUrls);
-    }
-  }
-
-
-  function openLightbox(src) {
-    document.getElementById('lightboxImg').src = src;
-    document.getElementById('lightboxModal').style.display = 'flex';
-  }
-
-  function closeLightbox() {
-    document.getElementById('lightboxModal').style.display = 'none';
-  }
-
-  loadAutoGallery();
-</script>
-<!-- ==================== SELESAI BAGIAN GALERI KEBAHAGIAAN (MARQUEE BERJALAN OTOMATIS) ==================== -->
-<footer>&copy; 2026 <strong>Gita Vacation</strong> (gitavacation.com). Segera hadir dengan paket wisata lengkap.</footer>
-  <div class="floating-social">
-<a href="https://instagram.com/gita_vacation" target="_blank" rel="noopener noreferrer" class="float-btn float-ig" aria-label="Instagram Gita Vacation">
-<span class="float-label">Instagram Kami</span>
-<svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-</a>
-<a href="https://wa.me/6285196383417" target="_blank" rel="noopener noreferrer" class="float-btn float-wa" aria-label="Chat WhatsApp Gita Vacation">
-<span class="float-label">Chat WhatsApp</span>
-<svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-5.824 4.74-10.563 10.564-10.563 2.826 0 5.484 1.101 7.48 3.097 1.995 1.996 3.095 4.653 3.094 7.48-.001 5.825-4.74 10.564-10.564 10.564z"/></svg>
-</a>
-</div>
-
-<script>
-const dataWisata=[
-{title:"Eksplorasi Gunung Prau",loc:"📍 Dieng, Jawa Tengah",text:"Nikmati pesona negeri di atas awan dari puncak Gunung Prau dengan panorama lautan awan pagi hari dan pemandangan megah deretan gunung di Jawa Tengah. Cocok untuk pendakian santai maupun wisata alam bersama rombongan.",tags:["✓ Pemandu Lokal","✓ Spot Golden Sunrise","✓ Dokumentasi Foto"]},
-{title:"Sunrise Lava Tour Merapi",loc:"📍 Kaliurang, Yogyakarta",text:"Rasakan sensasi berpetualang menyusuri jalur bekas aliran lahar Gunung Merapi menggunakan mobil Jeep 4x4 terbuka. Mengunjungi Museum Sisa Hartaku, Batu Alien, dan manuver seru di Kali Kuning.",tags:["✓ Jeep 4x4 Privat","✓ Driver Berpengalaman","✓ Tiket Masuk Kawasan"]},
-{title:"Obelix Sea View Jogja",loc:"📍 Gunung Kidul, Yogyakarta",text:"Destinasi wisata tebing pinggir laut dengan pemandangan langsung menghadap Samudra Hindia dan Pantai Parangtritis. Dilengkapi berbagai spot foto modern, kolam renang infinity, dan hiburan senja yang memukau.",tags:["✓ Pemandangan Sunset Laut","✓ Spot Foto Ikonik","✓ Cocok untuk Keluarga"]},
-{title:"Grafika Cikole Lembang",loc:"📍 Lembang, Bandung Barat",text:"Kawasan wisata terpadu di tengah sejuknya hutan pinus kaki Gunung Tangkuban Perahu. Menawarkan area rekreasi keluarga, kuliner khas Sunda, hingga berbagai wahana permainan alam terbuka.",tags:["✓ Udara Sejuk Hutan Pinus","✓ Area Wisata Keluarga","✓ Resto & Kuliner Lokal"]},
-{title:"Golden Sunrise Dieng Plateau",loc:"📍 Wonosobo & Banjarnegara",text:"Perjalanan wisata budaya dan alam mengunjungi Bukit Sikunir, Telaga Warna, Kawah Sikidang, serta kompleks Candi Arjuna yang bersejarah dengan suasana kabut pegunungan yang asri.",tags:["✓ Bukit Sikunir","✓ Telaga Warna & Kawah","✓ Wisata Budaya & Alam"]},
-{title:"HeHa Sky View Yogyakarta",loc:"📍 Patuk, Gunung Kidul",text:"Tempat wisata hits di perbukitan Gunung Kidul yang menyajikan panorama gemerlap lampu kota Yogyakarta dari ketinggian, lengkap dengan teras kaca, taman santai, dan beragam pilihan kuliner.",tags:["✓ Sky Glass & Spot Foto","✓ Pemandangan Kota Jogja","✓ Area Santai & Kuliner"]},
-{title:"Eksotisme Gunung Bromo",loc:"📍 Bromo Tengger Semeru",text:"Saksikan keajaiban matahari terbit dari Penanjakan, melintasi lautan pasir luas dengan Jeep Hardtop, mendaki tangga kawah Bromo, serta berfoto di Padang Savana Bukit Teletubbies.",tags:["✓ Sunrise Penanjakan","✓ Kawah & Pasir Berbisik","✓ Bukit Teletubbies"]},
-{title:"Penginapan Alam Damae Cikole",loc:"📍 Cikole, Lembang",text:"Pilihan akomodasi bernuansa alam di kawasan Cikole Lembang yang tenang dan nyaman. Sangat ideal untuk menginap bersama keluarga besar maupun peserta acara gathering perusahaan.",tags:["✓ Suasana Asri & Tenang","✓ Kapasitas Rombongan","✓ Dekat Objek Wisata Lembang"]},
-{title:"Fun Offroad Land Rover",loc:"📍 Cikole & Sukawana, Lembang",text:"Pacu adrenalin Anda melintasi trek lumpur, tanjakan terjal, dan jalanan berbatu di tengah hutan belantara menggunakan armada mobil offroad klasik yang tangguh dan aman.",tags:["✓ Armada Offroad Tangguh","✓ Jalur Hutan & Kebun Teh","✓ Instruktur Profesional"]},
-{title:"Fun Game & Team Building",loc:"📍 Lembang & Bandung",text:"Program kegiatan outbound interaktif yang dirancang khusus untuk mempererat kekompakan tim perusahaan, sekolah, maupun komunitas melalui permainan seru di alam terbuka.",tags:["✓ Instruktur Outbound","✓ Peralatan Permainan Lengkap","✓ Konsep Acara Fleksibel"]},
-{title:"Paket Sewa Mobil & Driver Wisata",loc:"📍 Yogyakarta & Sekitarnya",text:"Layanan transportasi wisata nyaman dengan armada bersih dan terawat, didampingi pengemudi ramah yang menguasai rute wisata lokal untuk memastikan perjalanan Anda tepat waktu dan aman.",tags:["✓ Armada Bersih & Nyaman","✓ Driver Ramah & Berpengalaman","✓ Rute Fleksibel Sesuai Jadwal"]}
-];
-const items=document.querySelectorAll(".arc-item"),dotsBox=document.getElementById("dotsList"),descCard=document.getElementById("descCard"),dTitle=document.getElementById("dTitle"),dLoc=document.getElementById("dLoc"),dText=document.getElementById("dText"),dTags=document.getElementById("dTags"),total=items.length;
-let cur=0;
-items.forEach((_,i)=>{const s=document.createElement("span");s.className=i===0?"dot-btn active":"dot-btn";s.onclick=()=>goTo(i);dotsBox.appendChild(s)});
-const dots=document.querySelectorAll(".dot-btn");
-function goTo(n){
-cur=(n+total)%total;
-items.forEach((el,i)=>{el.className="arc-item pos-"+((i-cur+total)%total)});
-dots.forEach((d,i)=>{d.classList.toggle("active",i===cur)});
-const info=dataWisata[cur];
-descCard.style.opacity="0.4";
-setTimeout(()=>{dTitle.textContent=info.title;dLoc.textContent=info.loc;dText.textContent=info.text;dTags.innerHTML=info.tags.map(t=>`<span class="tag-item">${t}</span>`).join("");descCard.style.opacity="1"},130);
-}
-items.forEach((el,i)=>{el.onclick=()=>{if(i!==cur)goTo(i)}});
-document.getElementById("btnNext").onclick=()=>goTo(cur+1);
-document.getElementById("btnPrev").onclick=()=>goTo(cur-1);
-let sx=0;const st=document.getElementById("arcStage");
-st.ontouchstart=e=>{sx=e.touches[0].clientX};
-st.ontouchend=e=>{const df=sx-e.changedTouches[0].clientX;if(Math.abs(df)>40)goTo(df>0?cur+1:cur-1)};
-st.onmousedown=e=>{sx=e.clientX};
-st.onmouseup=e=>{const df=sx-e.clientX;if(Math.abs(df)>40)goTo(df>0?cur+1:cur-1)};
-</script>
-  
-
-
-</body>
-</html>
-
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const f=b.dataset.f; document.querySelectorAll('.dest').forEach(c=>c.hidden=f!=='all'&&c.dataset.region!==f);
+}));
+document.getElementById('quoteForm').addEventListener('submit',e=>{e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Halo Gita Vacation, saya mau minta penawaran perjalanan.\nTujuan: ${v('tujuan')}\nTanggal: ${v('tanggal')||'-'}\nJumlah peserta: ${v('peserta')||'-'}\nMohon info pilihan rute dan harganya. Terima kasih.`;
+ window.open('https://wa.me/6285196383417?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+const fallback=["jeep-rombongan.webp", "cave-tubing.webp", "rafting.webp", "lost-world-park.webp", "rumah-gadang.webp", "gathering-hutan-pinus.webp", "rombongan-bromo.webp", "wisata-keluarga.webp", "gathering-perbukitan.webp", "goa-pindul.webp", "lompat-bersama.webp", "rombongan-bus.webp", "puncak-lawang.webp", "acara-gathering.webp"];
+const alt={'jeep-rombongan.webp':'Rombongan tamu di atas jeep wisata','cave-tubing.webp':'Tamu mengikuti cave tubing','rafting.webp':'Rombongan rafting menyusuri sungai','lost-world-park.webp':'Rombongan jeep di The Lost World Park','rumah-gadang.webp':'Tamu berfoto di depan rumah gadang','gathering-hutan-pinus.webp':'Gathering di hutan pinus','rombongan-bromo.webp':'Rombongan tamu di Bromo','wisata-keluarga.webp':'Rombongan wisata keluarga','gathering-perbukitan.webp':'Gathering rombongan di perbukitan','goa-pindul.webp':'Rombongan tamu di Goa Pindul','lompat-bersama.webp':'Tamu melompat bersama di spot wisata','rombongan-bus.webp':'Rombongan dan bus pariwisata','puncak-lawang.webp':'Tamu di Puncak Lawang','acara-gathering.webp':'Acara gathering bersama Gita Vacation'};
+function render(files){document.getElementById('gallery').innerHTML=files.map(f=>`<figure><img src="assets/galeri/${encodeURIComponent(f)}" alt="${alt[f]||'Dokumentasi perjalanan tamu Gita Vacation'}" loading="lazy"></figure>`).join('')}
+fetch('assets/galeri/list.json').then(r=>r.ok?r.json():Promise.reject()).then(f=>render(Array.isArray(f)&&f.length?f:fallback)).catch(()=>render(fallback));
+</script></body></html>
